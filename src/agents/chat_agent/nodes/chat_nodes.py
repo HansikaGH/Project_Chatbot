@@ -9,6 +9,9 @@ load_dotenv()
 
 GROQ_API_KEY = os.getenv('GROQ_API_KEY')
 
+template = """You are a helpful AI assistant."""
+
+
 def chat(state: ChatAgentState) -> ChatAgentState:
     """
     """

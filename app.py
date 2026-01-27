@@ -46,7 +46,7 @@ if "messages" not in st.session_state:
 
 # ------------------ Sidebar ------------------
 
-st.sidebar.title("🧵 Threads")
+st.sidebar.title("🧵 Chats")
 
 threads = get_threads()
 

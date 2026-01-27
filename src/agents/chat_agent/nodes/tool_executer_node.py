@@ -10,7 +10,7 @@ tools = [
 
 tools_by_name = {tool.name: tool for tool in tools}
 
-def tool_executor(state: ChatAgentState) -> ChatAgentState:
+def tool_executer(state: ChatAgentState) -> ChatAgentState:
     """
     Executes tool calls found in the last message of the chat agent state.
     """

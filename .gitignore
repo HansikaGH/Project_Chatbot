@@ -12,3 +12,5 @@ __pycache__/
 # IDE files
 .idea/
 .ipynb_checkpoints/
+
+main2.py
